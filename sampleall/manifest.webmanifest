@@ -1,0 +1,24 @@
+{
+  "name": "SampleAll — Music Studio & Piano Teacher",
+  "short_name": "SampleAll",
+  "description": "Analyze songs, see every note, sample, remix for new instruments, and learn them on piano.",
+  "id": "./",
+  "start_url": "./#studio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070a16",
+  "theme_color": "#070a16",
+  "categories": ["music", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Piano Teacher", "url": "./#teacher", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Sampler", "url": "./#sampler", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Remix Lab", "url": "./#remix", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

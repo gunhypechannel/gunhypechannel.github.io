@@ -1,0 +1,1 @@
+Whisper model weights: Copyright (c) 2022 OpenAI, MIT License. ONNX export: k2-fsa/sherpa-onnx (Apache-2.0). Embedding re-quantised to int8 for SampleAll.

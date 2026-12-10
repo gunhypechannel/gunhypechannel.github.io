@@ -1,0 +1,12 @@
+HTDemucs (Hybrid Transformer Demucs) music source separation.
+Model and weights: Alexandre Defossez, Simon Rouard et al., Meta AI - https://github.com/facebookresearch/demucs - MIT License.
+Browser export (mixed precision, 21 chained ONNX pieces): monteslu/htdemucs-web-onnx on Hugging Face - MIT License.
+Stored here as base64 text parts (pNN.K.b64.txt) listed in manifest.json; sep.js joins and decodes them.
+STFT/iSTFT and overlap-add in sep.js are ported from demucs-web by timcsy (https://github.com/timcsy/demucs-web) - MIT License.
+
+MIT License: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

@@ -1,0 +1,13 @@
+Sampled instruments used by SampleAll
+
+Piano (samples/piano.json): Salamander Grand Piano V3 by Alexander Holm, a Yamaha C5 sampled in minor thirds.
+  Licence: Creative Commons Attribution 3.0 (http://creativecommons.org/licenses/by/3.0/).
+  MP3 conversion from the Tone.js audio repository (https://github.com/Tonejs/audio/tree/master/salamander).
+
+All other instruments: Fluid R3 General MIDI SoundFont (FluidR3_GM.sf2) by Frank Wen.
+  Licence: Creative Commons Attribution 3.0, as distributed in the MIDI.js soundfonts by Benjamin Gleitzman
+  (https://github.com/gleitz/midi-js-soundfonts). Notes kept every three semitones; the app re-pitches
+  between them. Instrument -> preset: see index.json.
+
+Changes made here: a subset of notes was selected and packed per instrument (<instrument>.json holds each note's
+MP3 as base64, keyed by MIDI note number). The audio is unaltered.

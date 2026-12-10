@@ -1,0 +1,1 @@
+{"model": "Kim_Vocal_2 (MDX-Net, from Ultimate Vocal Remover)", "nfft": 7680, "hop": 1024, "dimF": 3072, "dimT": 256, "compensate": 1.009, "bytes": 66759214, "sha": "c44d82e00247", "parts": ["kim.0.b64.txt", "kim.1.b64.txt", "kim.2.b64.txt", "kim.3.b64.txt", "kim.4.b64.txt"]}

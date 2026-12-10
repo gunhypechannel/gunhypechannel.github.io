@@ -1,0 +1,4 @@
+YAMNet sound-event classifier (TensorFlow.js conversion), by Google.
+Source: TensorFlow Hub / Kaggle Models, google/yamnet (tfjs).
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Class map (yamnet_class_map.csv) from the AudioSet ontology, CC BY 4.0.

@@ -1,0 +1,6 @@
+lame.min.js is lamejs 1.2.1 (https://github.com/zhuker/lamejs), a JavaScript port of LAME (https://lame.sourceforge.net).
+License: LGPL-3.0. It is kept unmodified as a separate file; SampleAll only calls it to encode MP3s.
+
+ort/ is onnxruntime-web 1.22.0 (Microsoft, MIT license, see ort/LICENSE.txt). ort-wasm-simd-threaded.jsep.mjs is saved as .js so the local server sends it as JavaScript.
+tf.min.js is TensorFlow.js 4.22.0 (Google, Apache-2.0, license header kept inside tf.min.js; full text: https://www.apache.org/licenses/LICENSE-2.0).
+The app uses these copies first, so it works offline; the internet is only a fallback.

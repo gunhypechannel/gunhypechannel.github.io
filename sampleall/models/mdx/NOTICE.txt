@@ -1,0 +1,1 @@
+Kim_Vocal_2 MDX-Net vocal separation model by Kimberley Jensen, distributed with Ultimate Vocal Remover (MIT License, github.com/Anjok07/ultimatevocalremovergui). Used here unmodified.
