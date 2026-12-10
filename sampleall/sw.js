@@ -1,6 +1,6 @@
 // sw.js - offline support for the installed app. The app files are cached on install; fonts and the
 // on-demand libraries (MP3 encoder, PDF writer) are cached the first time they are used.
-const VERSION = 'sampleall-v21-202612100600';
+const VERSION = 'sampleall-v22-202612101100';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', "app.js","keypiano.js","lead.js","arrange.js","core.js","dsp.js","dsp2.js","engine.js","explorer.js","inst.js","library.js","notation.js","remix.js","sampler.js","fuse.js","lyrics.js","builder.js","plus.js","maker.js","gamekit.js","plus2.js","ai-worker.js","mdx.js","studio.js","teacher.js","game.js","nav.js","theory.js","ui.js","ui2.js","worker.js","ml.js","sep.js","samples/index.json"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('sampleall-v') && k !== VERSION && k !== VERSION + '-ext').map(k => caches.delete(k)))).then(() => self.clients.claim())); });

@@ -720,7 +720,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   /* website (phone) version: once the offline helper is in charge the page is reloaded once so it gets the faster mode (not on iPhone, whose browser has no such mode) */
   if (location.protocol === 'https:' && !self.crossOriginIsolated && /Chrome|Android/.test(navigator.userAgent) && !/iP(hone|ad|od)|CriOS/.test(navigator.userAgent) && !sessionStorage.getItem('sa-coi')) navigator.serviceWorker.ready.then(() => { if (navigator.serviceWorker.controller && !self.crossOriginIsolated) { sessionStorage.setItem('sa-coi', '1'); location.reload(); } });
   const t0 = Date.now(), had = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had && Date.now() - t0 < 30000 && !sessionStorage.getItem('sa-upd')) { sessionStorage.setItem('sa-upd', '1'); location.reload(); } });
+  navigator.serviceWorker.addEventListener('controllerchange', () => { /* first visit to the website: the offline helper has just taken over; one reload turns on the faster mode */ if (!had && location.protocol === 'https:' && !self.crossOriginIsolated && /Chrome|Android/.test(navigator.userAgent) && !/iP(hone|ad|od)|CriOS/.test(navigator.userAgent) && !sessionStorage.getItem('sa-coi')) { sessionStorage.setItem('sa-coi', '1'); return location.reload(); } if (had && Date.now() - t0 < 30000 && !sessionStorage.getItem('sa-upd')) { sessionStorage.setItem('sa-upd', '1'); location.reload(); } });
 }
 // keep the screen awake while practising
 document.addEventListener('click', async () => { try { if ('wakeLock' in navigator && !window._wl) window._wl = await navigator.wakeLock.request('screen'); } catch (e) {} }, { once: true });
